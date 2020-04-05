@@ -8,8 +8,8 @@ In this git repository you'll read more about the admin panel, client app, webso
 
 # Components
 
-[Admin panel](adminpanel)
-[Client app](clientapp)
-[uWebsockets](uwebsockets)
-[Game runner](gamerunner)
-[Games](games)
+[Admin panel](adminpanel)  
+[Client app](clientapp)  
+[uWebsockets](uwebsockets)  
+[Game runner](gamerunner)  
+[Games](games)  
