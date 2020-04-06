@@ -22,3 +22,6 @@ In this git repository you'll read more about the admin panel, client app, webso
 
 # Development
 [Adding games](adding-games)
+
+# C4 model
+[C4 model](c4-model)
