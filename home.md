@@ -11,7 +11,7 @@ In this git repository you'll read more about the admin panel, client app, webso
 [Admin panel](adminpanel)  
 [Client app](clientapp)  
 [uWebsockets](uwebsockets)  
-[Game runner](gamerunner)  
+[Game runner](game-runner)  
 [Games](games)  
 
 # How are Paaspoints calculated
