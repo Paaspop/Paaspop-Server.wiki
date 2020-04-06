@@ -36,6 +36,13 @@ in each folder to start the different parts of the project. This should result i
 **Admin panel:**  
 ![image](uploads/b01a2a06adeb03202e087012d20d5cc0/image.png)
 
+### Logging in the admin panel
+
+If you have not removed the adminSeeder.js from [/adminpanel/server/db/seeders](https://git.fhict.nl/delta-projecten/paaspop/paaspop-server/-/blob/master/adminpanel/src/server/db/seeders/adminSeeder.js) you can login using:
+
+Username: ``admin`` or ``admin2``  
+Password: ``admin``
+
 ### What does debug do?
 
 1.  Debug mode enables a lot of console logs to see what is happening in each part of the program.
