@@ -43,4 +43,32 @@ in each folder to start the different parts of the project. This should result i
 
 ## Production mode
 
-To install the project for production mode start of by pulling the git repository
+To install the project for production mode start of by pulling the git repository. After pulling the project you'll notice a .env.copy in the following folders:
+
+*  adminpanel
+*  clientapp
+*  uwebsockets
+
+Copy these to .env and change the following values:
+* adminpanel
+  * DEBUG_MODE=false
+  * NODE_ENV='production'
+  * ADMIN_TOKEN= RANDOM GENERATED 32 CHARACTER TOKEN
+  * GAME_TOKEN= RANDOM GENERATED 32 CHARACTER TOKEN
+  * POINTS_TOKEN= RANDOM GENERATED 32 CHARACTER TOKEN
+  * WEBSOCKET_AUTOCONNECT=true
+* clientapp
+  * VUE_APP_DEBUG_MODE=false
+* uwebsockets
+  * ADMIN_TOKEN= adminpanel -> ADMIN_TOKEN
+  * GAME_TOKEN= adminpanel -> GAME_TOKEN
+  * DEBUG=false
+
+For the random generated tokens I like to use this website: [Passwords generator](https://passwordsgenerator.net/)
+
+With the following settings:  
+![image](uploads/7995240ce1362ed8c72862eb8aeb9804/image.png)
+
+After you have changed the .env variables you can go to the root of the project where the ''Dockerfile'' is located. 
+
+Enter the following command to start everything:
