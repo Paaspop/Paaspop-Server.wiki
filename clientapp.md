@@ -12,7 +12,7 @@ When a game is running and the client joined, a active web-socket connection is 
 
 | Name | Description | Example |
 | ------ | ------ | ----- |
-| userJoined | The message a clients send to the game upon connecting | {"data":{"userJoined":"user nickname"}} |
+| userJoined | The message a clients send to the game upon connecting | {"data":{"userJoined": <br> {"nickname":"user nickname", id: "user id"} <br> } }|
 
 **The data a game can send to the client:**
 
