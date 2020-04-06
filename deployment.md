@@ -1,0 +1,44 @@
+# Deployment guide
+
+Down here you'll read about deployment for localhost development and for production
+
+## Localhost
+
+Start with pulling the git repository. After pulling the project you'll notice a .env.copy in the following folders:
+
+*  adminpanel
+*  clientapp
+*  uwebsockets
+
+Copy these to .env and make sure the debug mode is set to true.
+
+After this go into each folder individually and run the following command to install the needed packages:
+> npm install
+
+After the packages are installed run the following command to install nodemon:
+> npm install -g nodemon
+
+This will make sure that when you work on the project you don't have to restart the project for each change you make.
+
+To start each project run
+> npm install
+
+in each folder to start the different parts of the project. This should result in something like this:
+
+**uWebsockets:**  
+![image](uploads/c4b808e8634d036c7a64e71f517184e4/image.png) 
+
+**Client app:**  
+![image](uploads/0eb9bfa5efa61fdb6a1b2ba1a5a535ac/image.png)  
+
+**Admin panel:**  
+![image](uploads/b01a2a06adeb03202e087012d20d5cc0/image.png)
+
+### What does debug do?
+
+1.  Debug mode enables a lot of console logs to see what is happening in each part of the program.
+2.  Debug mode makes sure the client-app makes API calls to localhost:5454. Otherwhise it would make a call on the docker network in production mode.
+
+## Production mode
+
+To install the project for production mode start of by pulling the git repository
