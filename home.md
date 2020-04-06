@@ -13,3 +13,6 @@ In this git repository you'll read more about the admin panel, client app, webso
 [uWebsockets](uwebsockets)  
 [Game runner](gamerunner)  
 [Games](games)  
+
+# Deployment
+[Deploy guide](deployment)
