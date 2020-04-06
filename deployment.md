@@ -1,6 +1,8 @@
 # Deployment guide
 
 Down here you'll read about deployment for localhost development and for production
+* [Localhost](#localhost)
+* [Production](#production-mode)
 
 ## Localhost
 
