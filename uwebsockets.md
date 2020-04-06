@@ -2,6 +2,16 @@
 
 uWebsocketsJS is a websocket server made for NodeJS using a C++ engine for the websockets. This makes sure that it's fast and can handle alot of clients at the same time.
 
+In this document you'll read more about the available HTTP and WS routes, the different websocket channels and client roles and how game data is stored.
+
+## Table of content
+
+*  [HTTP routes](#http-routes)
+*  [WS routes](#ws-routes)
+  * [Channels](#channels)
+  * [Roles](#roles)
+*  [Storage](#storage)
+
 ## HTTP Routes
 
 The websocket server opens up two http routes for communication from the admin panel.
@@ -43,3 +53,9 @@ The game clients publish data to the ``users_channel``
 
 The user client will be subscribed to the ``users_channel``.  
 The user clients publish data to the ``game_channel``
+
+## Storage
+
+When a game is started, the game data will be stored using ``node-persist``. This stores small JSON values in to files which can be found in [/storage](https://git.fhict.nl/delta-projecten/paaspop/paaspop-server/-/tree/master/uwebsockets%2Fstorage). 
+
+When a game is stopped, each file in the folder will be deleted.
