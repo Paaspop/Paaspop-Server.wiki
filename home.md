@@ -14,5 +14,7 @@ In this git repository you'll read more about the admin panel, client app, webso
 [Game runner](gamerunner)  
 [Games](games)  
 
+# How are Paaspoints calculated
+(Paaspop calculation)[paaspoppointscalculation]
 # Deployment
 [Deploy guide](deployment)
