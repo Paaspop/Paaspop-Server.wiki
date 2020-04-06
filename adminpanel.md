@@ -2,8 +2,6 @@
 
 The admin panel is made in Express JS
 
-## Structure
-
 ## API Routes
 
 ### User routes
