@@ -50,6 +50,8 @@ Password: ``admin``
 
 ## Production mode
 
+### .env
+
 To install the project for production mode start of by pulling the git repository. After pulling the project you'll notice a .env.copy in the following folders:
 
 *  adminpanel
@@ -76,6 +78,16 @@ For the random generated tokens I like to use this website: [Passwords generator
 With the following settings:  
 ![image](uploads/7995240ce1362ed8c72862eb8aeb9804/image.png)
 
-After you have changed the .env variables you can go to the root of the project where the ''Dockerfile'' is located. 
+### Admin seeder 
+
+If you have not removed the adminSeeder.js from [/adminpanel/server/db/seeders](https://git.fhict.nl/delta-projecten/paaspop/paaspop-server/-/blob/master/adminpanel/src/server/db/seeders/adminSeeder.js), change the default admin/admin username and logins from this file.
+
+### Docker
+
+If you have updated the .env files and the [adminSeeder.js](https://git.fhict.nl/delta-projecten/paaspop/paaspop-server/-/blob/master/adminpanel/src/server/db/seeders/adminSeeder.js) you can start the docker compose file.
 
 Enter the following command to start everything:
+
+> docker-compose up --build -d
+
+This should set the whole project in motion.
