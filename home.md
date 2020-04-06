@@ -16,7 +16,10 @@ In this git repository you'll read more about the admin panel, client app, webso
 
 # How are Paaspoints calculated
 
-[Paaspop calculation](paaspoppointscalculation)
+[Paaspop calculation](paaspop-points-calculation)
 
 # Deployment
 [Deploy guide](deployment)
+
+# Development
+[Adding games](adding-games)
