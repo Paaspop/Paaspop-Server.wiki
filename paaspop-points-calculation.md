@@ -1,5 +1,5 @@
 # How points are calculated
 
-Each game has a maximum of 75 Paaspop points that can be distributed. The player with the highest game-points score gets
+Each game can reward a player with 75 paaspop points + 7.5 paaspop points for participation.
 
 # Array tests
