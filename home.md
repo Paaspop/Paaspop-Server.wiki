@@ -17,8 +17,8 @@ In this git repository you'll read more about the admin panel, client app, webso
 
 [Paaspop calculation](paaspop-points-calculation)
 
-# Deployment
-[Deploy guide](deployment)
+# Development & Deployment
+[Development & Deploy guide](deployment)
 
 # Development
 [Adding games](adding-games)
