@@ -23,7 +23,7 @@ After the packages are installed run the following command to install nodemon:
 This will make sure that when you work on the project you don't have to restart the project for each change you make.
 
 To start each project run
-> npm install
+> npm start
 
 in each folder to start the different parts of the project. This should result in something like this:
 
@@ -36,6 +36,10 @@ in each folder to start the different parts of the project. This should result i
 **Admin panel:**  
 ![image](uploads/b01a2a06adeb03202e087012d20d5cc0/image.png)
 
+
+### MongoDB
+
+Please don't forget to install MongoDB. This can be downloaded from [here](https://docs.mongodb.com/manual/installation/).
 ### Logging in the admin panel
 
 If you have not removed the adminSeeder.js from [/adminpanel/server/db/seeders](https://git.fhict.nl/delta-projecten/paaspop/paaspop-server/-/blob/master/adminpanel/src/server/db/seeders/adminSeeder.js) you can login using:
