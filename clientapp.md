@@ -19,6 +19,7 @@ When a game is running and the client joined, a active web-socket connection is 
 | Name | Description | Example | Options |
 | ------ | ------ | ----- | ----- |
 | status | The text on the status screen | {"status":"A status text (HTML)" | Status HTML |
+| userStatus | The text on the status screen for a specific user | {"userStatus":["user nickname", "Statustext"]} | Status HTML |
 | switchScreen| Switches the screen | {"switchScreen":"status"} | Screens: status, buttons, exit|
 | buttons | Send the buttons to show on the clients screen | {"buttons":["button1","button2"]} | An array with buttons (4 max) |
 | header | Set the header of all clients | {"header":"Header text"} |  Header string  |
@@ -33,7 +34,7 @@ When a game is running and the client joined, a active web-socket connection is 
 
 | Name | Description | Example |
 | ------ | ------ | ----- |
-| sendMessage | The message a clients send to the game upon pressing a button | {"data":{"user":"user nickname", "answer":"the button text"}} |
+| sendMessage | The message a clients send to the game upon pressing a button | {"data":{"user":"user nickname", "answer":"the button text"}, "id":"user id"} |
 
 ## App text options
 
