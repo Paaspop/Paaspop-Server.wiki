@@ -20,6 +20,10 @@ After this go into each folder individually and run the following command to ins
 After the packages are installed run the following command to install nodemon:
 > npm install -g nodemon
 
+After nodemon is installed correctly install sass-loader:
+> npm install -g sass-loader
+
+
 This will make sure that when you work on the project you don't have to restart the project for each change you make.
 
 To start each project run
