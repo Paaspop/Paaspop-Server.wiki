@@ -27,7 +27,7 @@ Down here you see the different routes that are used by the client app:
 | Stop game | POST | /game/stop | Stops a game |
 | Start round | POST | /game/round_start | Start the first route <br><small>(needed for joinMidGame)</small> |
 | Get current game| GET | /game/currently | Get current game data |
-| Save points | POST | /points/game/:id | Send user won points in a array <br> [ ["nickname":points],["nickname":points] ] |
+| Save points | POST | /points/apply | Send user won points in a array <br> [ "points":[{"user_id":"id","points":points}] ] |
 
 ### Admin routes
 
