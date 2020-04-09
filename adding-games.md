@@ -31,4 +31,7 @@ In here you'll see an variable named games which holds a array of objects. You c
 
 ## Adding the game to the game runner
 
-- Jurjun's part
+Add your game in a folder in the /games folder in the game runner i.e. /games/test_game/. 
+Make sure your game's folder correlates to the game's name, or it won't start!
+You can test if your game is working by typing the following in the console:
+`loadGame('test_game')`
