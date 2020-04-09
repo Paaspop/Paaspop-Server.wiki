@@ -1,12 +1,12 @@
 # Client app
 
-The client app is made in vueJs
+The client app is made in VueJS
 
 ## Structure
 
 ## Options
 
-When a game is running and the client joined, a active web-socket connection is made. This web-socket connection is used to receive and send data from and to the clients. Down here you see the different JSON objects the client listens to:
+When a game is running and a client joins, an active web-socket connection is made. This web-socket connection is used to receive and send data from and to the clients. Down here you see the different JSON objects the client listens to:
 
 **On join the next data is send:**
 
