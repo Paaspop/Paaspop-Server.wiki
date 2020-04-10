@@ -34,7 +34,7 @@ When a game is running and a client joins, an active web-socket connection is ma
 
 | Name | Description | Example |
 | ------ | ------ | ----- |
-| sendMessage | The message a clients send to the game upon pressing a button | {"data":{"user":"user nickname", "answer":"the button text"}, "id":"user id"} |
+| sendMessage | The message a clients send to the game upon pressing a button | {"data":{"user":"user nickname", "answer":"the button text", "id":"user id"}} |
 
 ## App text options
 
