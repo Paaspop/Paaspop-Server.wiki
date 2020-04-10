@@ -49,4 +49,4 @@ There are several functions that will help you integrate your game into the game
 | Unload Game | unloadGame() | Force unload game from the game runner |
 | WS Connect | connect() | Manually reconnect the game runner to WebSocket |
 | WS Close | closeConnection() | Manually disconnect the game runner from WebSocket |
-| WS Send data | wsSendData() | Sent custom data to WebSocket. Make sure it is a JSON object. Only use it if you know what you're doing! |
+| WS Send data | wsSendData() | Send custom data to WebSocket. Make sure it is a JSON object. Only use it if you know what you're doing! |
