@@ -27,6 +27,7 @@ There are several functions games can call to communicate with other parts of th
 | Load Out Transition | loadOutTransition() | Unload the closing transition |
 | Enable Footer | enableFooter() | Enable game runner footer |
 | Disable Footer | disableFooter() | Disable game runner footer |
+| Send points | sendPoints(points) | Send user won points in array (Points = array with JSON data [{'user_id':id, 'points':points}]) |
 
 ## Events
 
