@@ -26,7 +26,7 @@ In here you'll see an variable named games which holds a array of objects. You c
 | ------ | ------ | ------ | ------ |
 | name | The name of your game | String | "test_game" |
 | joinMidGame | Are players allowed to join mid game | Boolean | true / false |
-| responseAnswer | What does the websocket server send back after a users input <br> hold to let the user wait and again if the button can be repeatidly pressed | String | "hold" / "again" |
+| responseAnswer | What does the websocket server send back after a users input <br> hold to let the user wait and again if the button can be repeatidly pressed | String | "wait" / "again" |
 | image | The name of the image of the game | String | "default.jpg" |
 
 ## Adding the game to the game runner
