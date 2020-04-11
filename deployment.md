@@ -9,7 +9,7 @@ Down here you'll read about deployment for localhost development and for product
 Start with pulling the git repository. After pulling the project you'll notice a .env.copy in the following folders:
 
 *  adminpanel
-*  clientapp
+*  nginx
 *  uwebsockets
 
 Copy these to .env and make sure the debug mode is set to true.
