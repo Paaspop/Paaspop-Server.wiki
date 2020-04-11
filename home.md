@@ -15,7 +15,7 @@ In this git repository you'll read more about the admin panel, client app, webso
 
 # How are Paaspoints calculated
 
-[Paaspop calculation](paaspop-points-calculation)
+[Paaspop points calculation](paaspop-points-calculation)
 
 # Deployment
 [Deploy guide](deployment)
