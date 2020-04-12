@@ -17,6 +17,8 @@ There are several functions games can call to communicate with other parts of th
 | Next Round | nextRound(buttons) | Start the next round with the buttons that round uses |
 | Send Answer | sendAnswer(answer) | Sends the correct answer to the mobile client |
 | Set Live Header | setLiveHeader(header, [userNickname]) | Send a live header to all, or to a certain user if specified |
+| Set screen | setScreen(screen) | Set the current screen for all clients connected |
+| Set status| setStatus(status, userNickname = null) | Set the status for everyone, or optional for a specific user |
 | Clear Live Header | clearLiveHeader([userNickname]) | Clears the live header from all, or from a certain user if specified |
 | Set Live Footer | setLiveFooter(footer, [userNickname]) | Send a live footer to all, or to a certain user if specified |
 | Clear Live Footer | clearLiveFooter([userNickname]) | Clears the live footer from all, or from a certain user if specified |
