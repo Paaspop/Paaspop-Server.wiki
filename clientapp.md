@@ -40,4 +40,4 @@ When a game is running and a client joins, an active web-socket connection is ma
 
 Down here you can see the places where the text that a game sends will be shown:
 
-![image](uploads/5f965349d91938602b53b0fb22a09539/image.png)
+![image](uploads/372424aabfc7aded09fb26e75ed919de/image.png)
