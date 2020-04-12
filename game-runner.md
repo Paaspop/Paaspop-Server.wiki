@@ -39,6 +39,7 @@ Your game will have to specify these functions in its own code, for the game run
 
 | Name | Route | Description|
 | ------ | ------ | ------ |
+| user Joined | gameUserJoined(user, userId) | User has joined a game |
 | User Input | gameUserInput(user, userId, data) | User has pressed a button and joins the game |
 | Force Stop | gameForceStop() | Game was forced to stop |
 
