@@ -15,6 +15,7 @@ There are several functions games can call to communicate with other parts of th
 | Name | Route | Description|
 | ------ | ------ | ------ |
 | Next Round | nextRound(buttons) | Start the next round with the buttons that round uses |
+| Send user buttons | sendUserButtons(buttons, userNickname) | Send buttons to a specific user nickname |
 | Send Answer | sendAnswer(answer) | Sends the correct answer to the mobile client |
 | Set Live Header | setLiveHeader(header, [userNickname]) | Send a live header to all, or to a certain user if specified |
 | Set screen | setScreen(screen) | Set the current screen for all clients connected |
